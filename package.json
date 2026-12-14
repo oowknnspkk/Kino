@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "kino": "^1.0.0-alpha.6",
+    "vite": "^8.4.2"
+  }
+}
