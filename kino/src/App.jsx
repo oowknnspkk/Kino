@@ -5,9 +5,12 @@ function App() {
 
   return (
     <>
+        <div className="logo">
+        <h2>Absolute cinema </h2>
+        </div>
       <div className="main">
         <div className="gora">
-          <h2>Absolute cinema </h2>
+          
         </div>
         <div className="repertuar">
           <div className="film1"></div>

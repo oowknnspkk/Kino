@@ -1,6 +1,14 @@
 .main{
   display: flex;
 }
+.logo{
+  background-color: aqua;
+  width: 235px;
+  height: 100px;
+}
+.logo h2{
+  color: white;
+}
 .film1{
   background-color: green;
   padding: 15px;
