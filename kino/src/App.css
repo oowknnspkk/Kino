@@ -9,6 +9,12 @@
 .logo h2{
   color: white;
 }
+.repertuar{
+  background-color: rgba(90, 85, 85, 0.445);
+  border-radius: 4px;
+  width: 300px;
+  height: 600px;
+}
 .film1{
   background-color: green;
   padding: 15px;
