@@ -3,7 +3,7 @@
 }
 .logo{
   background-color: aqua;
-  width: 432px;
+  width: auto;
   height: 100px;
 }
 .logo h2{
