@@ -16,7 +16,7 @@ function App() {
           <div className="film1">film1</div>
           <div className="film2">film2</div>
           <div className="film3">film3</div>
-          <div className="film4">film4</div>
+         
 
         </div>
  
