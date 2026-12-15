@@ -7,7 +7,7 @@ function App() {
     <>
       <div className="main">
         <div className="gora">
-          <h2>Absolute cinema</h2>
+          <h2>Absolute cinema </h2>
         </div>
         <div className="repertuar">
           <div className="film1"></div>
